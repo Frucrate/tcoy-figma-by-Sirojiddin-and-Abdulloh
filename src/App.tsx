@@ -1,4 +1,5 @@
 import Banner from "./components/banner/Banner"
+import Independence from "./components/Independence/Independence"
 import Navbar from "./components/Navbar/Navbar"
 
 
@@ -7,6 +8,7 @@ const App = () => {
     <div>
       <Navbar/>      
       <Banner/>
+      <Independence/>      
 
     </div>
   )
