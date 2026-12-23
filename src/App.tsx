@@ -1,7 +1,7 @@
 import Banner from "./components/banner/Banner"
+import Fsp from "./components/Fsp/Fsp"
 import Independence from "./components/Independence/Independence"
 import Navbar from "./components/Navbar/Navbar"
-
 
 const App = () => {
   return (
@@ -9,6 +9,7 @@ const App = () => {
       <Navbar/>      
       <Banner/>
       <Independence/>      
+      <Fsp/>
 
     </div>
   )
