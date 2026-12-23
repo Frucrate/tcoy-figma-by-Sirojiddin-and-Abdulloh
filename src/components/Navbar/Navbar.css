@@ -1,0 +1,22 @@
+nav{
+    padding: 15px 60px 16px 446px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 45px;
+}
+nav div{
+    display: flex;
+    gap: 15px;
+}
+.links{
+    color: #1F4D36;
+    font-size: 15px;
+}
+nav button{
+    padding: 11px 25px;
+    border: 1px solid #1F4D36;
+    border-radius: 100px;
+    background: transparent;
+
+}
